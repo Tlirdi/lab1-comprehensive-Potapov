@@ -1,6 +1,3 @@
-import os
-
-
 def calculate_cart_total(cart_sum, tier, promos):
     price = cart_sum
     if cart_sum > 15000:
@@ -17,6 +14,3 @@ def calculate_cart_total(cart_sum, tier, promos):
     if price < cart_sum * 0.70:
         price = cart_sum * 0.70
     return price
-
-
-THIS_LINE_IS_INTENTIONALLY_LONG_TO_TRIGGER_THE_FLAKE8_MAXIMUM_LINE_LENGTH_RULE_IN_THE_PULL_REQUEST_QUALITY_GATE
